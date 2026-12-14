@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi! I'm Hasti 👋
 
-<!--
-**lhastil/lhastil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Backend Developer | PHP & Laravel
 
-Here are some ideas to get you started:
+Coding is my passion. I love being around code and people who enjoy building things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I started my journey with PHP and Laravel, and I'm always excited to learn new languages and frameworks. 😌
+
+When it comes to errors, issues, and problems, I see them as opportunities to learn and grow.
+
+New ideas feel like new adventures to me — a chance to learn something new, challenge myself, and become better at what I do.
+
+I love building projects that actually work, writing clean and understandable code, and putting my best into every project. ☺️
+
+### What I work with
+
+- PHP & Object-Oriented Programming
+- Laravel
+- MySQL & Eloquent ORM
+- Authentication & Authorization
+- HTML & CSS
+- Git & GitHub
+- Linux & Terminal
+
+### To get in touch
+
+📧 Email: lhastil.ahmadi@yahoo.com
